@@ -54,7 +54,7 @@ jobs:
           $XVFB bash run-tests.sh
 
       # -----------------------------
-      # Artifact upload
+      # Artifact upload (tiny change to trigger workflow)
       # -----------------------------
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
